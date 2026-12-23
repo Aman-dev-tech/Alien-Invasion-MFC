@@ -67,6 +67,7 @@ Alien Invasion is a desktop shooting game in which the player controls a spacesh
 ## Developer
 
 **Aman Ullah**
+**Abdul Qayyum**
 
 BS Computer Science Student
 
